@@ -2,7 +2,7 @@
   "name": "@rhinestone/module-bases",
   "version": "0.0.1",
   "description": "Base Contracts for Smart Account Modules",
-  "license": "GPL-3.0",
+  "license": "MIT",
   "author": {
     "name": "Rhinestone",
     "url": "https://rhinestone.wtf"
